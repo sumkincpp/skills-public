@@ -4,8 +4,8 @@ description: "Review code for surprising, unnecessary, or questionable implement
 disable-model-invocation: true
 ---
 
-If no scope is provided, inspect unstaged changes and untracked
-files. Otherwise, review only the provided scope.
+If no scope is provided, inspect unstaged changes and untracked files.
+Otherwise, review only the provided scope.
 
 Look for WTF moments:
 - Accidental complexity and unnecessary abstractions.
@@ -16,8 +16,9 @@ Look for WTF moments:
 - Code that is difficult to understand or justify.
 - Unnecessary functionality (YAGNI).
 
-Inspect surrounding code to understand intent and trace how
-questionable decisions originated.
+Do not just ask whether the code works. Ask whether the code needs to exist in its current form.
+
+Inspect surrounding code to understand intent and trace how questionable decisions originated.
 
 For each finding, explain:
 - Where is the WTF?
